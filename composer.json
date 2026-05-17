@@ -1,0 +1,23 @@
+{
+    "name": "mojahed/php-multiquery",
+    "description": "Parallel MySQL query execution for raw PHP projects - Run multiple MySQL queries in parallel for efficient execution.",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Md Mojahedul Islam",
+            "email": "dev.mojahedul@gmail.com",
+            "homepage": "https://md-mojahed.github.io"
+        }
+    ],
+    "keywords": ["mysql", "parallel", "multiquery", "php", "performance", "concurrent", "database"],
+    "require": {
+        "php": "^7.4|^8.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Mojahed\\Raw\\": "src/"
+        }
+    },
+    "minimum-stability": "stable"
+}
